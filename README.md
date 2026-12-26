@@ -1,6 +1,12 @@
 # OPENMOON / 팀 Agent 확장 버전
 
-**업무 조회 도구·장기기억·대화형 견적 수정을 연결한 팀 시스템**
+**초기 견적 프로그램을 단독 개발한 뒤, 3인 팀에서 이전 주문 조건을 기억하는 상담 기능을 보완했습니다.**
+
+예를 들어 담당자가 “수량만 200개로 바꿔 줘”라고 요청하면 기존 품목과 규격을 유지할 수 있도록 이전 대화와 견적 정보를 연동했습니다.
+
+[웹 데모](https://openmoon-quote.wjddn5829.chatgpt.site/) · [핵심 코드](backend/app/services/conversation_summary_service.py#L101) · [단독 개발한 초기 버전](https://github.com/a77315829-byte/yullin-moon-design) · [전체 포트폴리오](https://github.com/a77315829-byte/ai-engineer-portfolio)
+
+> 가상 주문으로 견적 검토 과정을 체험할 수 있습니다. 팀 버전의 실제 상담 모델은 실행하지 않습니다.
 
 ![코드 기준 처리 흐름](docs/portfolio/architecture.png)
 
